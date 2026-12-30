@@ -1,0 +1,1 @@
+import{_ as t,o,c as a,ak as r}from"./chunks/framework.B66FFdnN.js";const p=JSON.parse('{"title":"AiDoggy","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),i={name:"index.md"};function s(n,e,c,d,l,_){return o(),a("div",null,[...e[0]||(e[0]=[r("",2)])])}const u=t(i,[["render",s]]);export{p as __pageData,u as default};
